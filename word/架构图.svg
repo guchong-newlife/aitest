@@ -1,0 +1,234 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 1250" font-family="Microsoft YaHei, PingFang SC, sans-serif">
+  <defs>
+    <linearGradient id="blueGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a73e8;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#4a9ff5;stop-opacity:1"/>
+    </linearGradient>
+    <linearGradient id="purpleGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#7C3AED;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#A78BFA;stop-opacity:1"/>
+    </linearGradient>
+    <linearGradient id="greenGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#00B280;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#34D399;stop-opacity:1"/>
+    </linearGradient>
+    <linearGradient id="orangeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FF9800;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#FBBF24;stop-opacity:1"/>
+    </linearGradient>
+    <filter id="shadow" x="-3%" y="-3%" width="106%" height="106%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#00000020"/>
+    </filter>
+    <filter id="shadowLight" x="-2%" y="-2%" width="104%" height="104%">
+      <feDropShadow dx="0" dy="1" stdDeviation="2" flood-color="#00000015"/>
+    </filter>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#1a73e8"/>
+    </marker>
+    <marker id="arrowGray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+
+  <!-- 背景 -->
+  <rect width="1100" height="1250" fill="#f8fafc" rx="8"/>
+
+  <!-- 标题 -->
+  <text x="550" y="38" text-anchor="middle" font-size="22" font-weight="700" fill="#171C26">事件分析模块 — 系统架构图</text>
+  <text x="550" y="58" text-anchor="middle" font-size="12" fill="#94a3b8">Vue 3 + Naive UI + ECharts + Pinia</text>
+
+  <!-- ═══════════════ VIEWS LAYER ═══════════════ -->
+  <rect x="30" y="75" width="1040" height="420" rx="10" fill="#fff" stroke="#e2e8f0" stroke-width="1" filter="url(#shadow)"/>
+  <rect x="30" y="75" width="1040" height="36" rx="10" fill="url(#blueGrad)"/>
+  <rect x="30" y="101" width="1040" height="10" fill="url(#blueGrad)"/>
+  <text x="550" y="97" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Views Layer — 视图层（Vue 3 SFC .vue）</text>
+
+  <!-- index.vue 大框 -->
+  <rect x="55" y="120" width="990" height="365" rx="6" fill="#f0f5ff" stroke="#1a73e8" stroke-width="1" stroke-dasharray="6,3"/>
+  <text x="70" y="140" font-size="12" font-weight="700" fill="#1a73e8">index.vue — 主页面（上中下三栏布局）</text>
+
+  <!-- Layer 子组件 -->
+  <!-- TopNavbar -->
+  <rect x="75" y="155" width="150" height="52" rx="5" fill="#fff" stroke="#e2e8f0" stroke-width="1" filter="url(#shadowLight)"/>
+  <text x="150" y="178" text-anchor="middle" font-size="11" font-weight="600" fill="#171C26">TopNavbar</text>
+  <text x="150" y="194" text-anchor="middle" font-size="9" fill="#94a3b8">Logo + 导航 + 用户</text>
+
+  <!-- BookmarkBar -->
+  <rect x="245" y="155" width="160" height="52" rx="5" fill="#fff" stroke="#e2e8f0" stroke-width="1" filter="url(#shadowLight)"/>
+  <text x="325" y="178" text-anchor="middle" font-size="11" font-weight="600" fill="#171C26">BookmarkBar</text>
+  <text x="325" y="194" text-anchor="middle" font-size="9" fill="#94a3b8">标题 + 书签选择/保存</text>
+
+  <!-- EventUnitList -->
+  <rect x="75" y="220" width="330" height="110" rx="5" fill="#fff" stroke="#e2e8f0" stroke-width="1" filter="url(#shadowLight)"/>
+  <text x="240" y="243" text-anchor="middle" font-size="12" font-weight="700" fill="#171C26">EventUnitList</text>
+  <text x="240" y="260" text-anchor="middle" font-size="9" fill="#94a3b8">事件单元容器 · 拖拽排序(DnD)</text>
+
+  <!-- RegularEventUnit -->
+  <rect x="90" y="275" width="145" height="42" rx="4" fill="#e8f0fe" stroke="#1a73e8" stroke-width="1"/>
+  <text x="162" y="293" text-anchor="middle" font-size="10" font-weight="600" fill="#1a73e8">RegularEventUnit</text>
+  <text x="162" y="308" text-anchor="middle" font-size="8" fill="#1a73e8">普通事件 (蓝色徽章)</text>
+
+  <!-- CustomEventUnit -->
+  <rect x="248" y="275" width="145" height="42" rx="4" fill="#f3effe" stroke="#7C3AED" stroke-width="1"/>
+  <text x="320" y="293" text-anchor="middle" font-size="10" font-weight="600" fill="#7C3AED">CustomEventUnit</text>
+  <text x="320" y="308" text-anchor="middle" font-size="8" fill="#7C3AED">自定义事件 (紫色徽章)</text>
+
+  <!-- ExpressionBuilder -->
+  <rect x="248" y="322" width="145" height="36" rx="4" fill="#faf8ff" stroke="#A78BFA" stroke-width="1" stroke-dasharray="3,2"/>
+  <text x="320" y="340" text-anchor="middle" font-size="9" fill="#7C3AED">ExpressionBuilder</text>
+  <text x="320" y="353" text-anchor="middle" font-size="8" fill="#A78BFA">括号/运算符/引用/预览</text>
+
+  <!-- 右侧：GlobalConfig + ActionButtons -->
+  <rect x="425" y="155" width="200" height="175" rx="5" fill="#fff" stroke="#e2e8f0" stroke-width="1" filter="url(#shadowLight)"/>
+  <text x="525" y="178" text-anchor="middle" font-size="11" font-weight="600" fill="#171C26">GlobalConfig</text>
+  <text x="525" y="198" text-anchor="middle" font-size="9" fill="#94a3b8">全局属性筛选</text>
+  <text x="525" y="215" text-anchor="middle" font-size="9" fill="#94a3b8">时间范围/对比/粒度</text>
+  <text x="525" y="232" text-anchor="middle" font-size="9" fill="#94a3b8">分组维度多选</text>
+
+  <rect x="645" y="155" width="180" height="175" rx="5" fill="#fff" stroke="#e2e8f0" stroke-width="1" filter="url(#shadowLight)"/>
+  <text x="735" y="178" text-anchor="middle" font-size="11" font-weight="600" fill="#171C26">ActionButtons</text>
+  <text x="735" y="210" text-anchor="middle" font-size="13" fill="#1a73e8">🔍 开始分析</text>
+  <text x="735" y="230" text-anchor="middle" font-size="11" fill="#94a3b8">↺ 重置条件</text>
+
+  <!-- ResultPanel -->
+  <rect x="75" y="345" width="750" height="130" rx="5" fill="#fff" stroke="#e2e8f0" stroke-width="1" filter="url(#shadowLight)"/>
+  <text x="450" y="368" text-anchor="middle" font-size="12" font-weight="700" fill="#171C26">ResultPanel — 分析结果展示区</text>
+
+  <rect x="90" y="380" width="170" height="55" rx="4" fill="#f0fdf4" stroke="#00B280" stroke-width="1"/>
+  <text x="175" y="400" text-anchor="middle" font-size="10" font-weight="600" fill="#00B280">ChartView</text>
+  <text x="175" y="416" text-anchor="middle" font-size="8" fill="#00B280">ECharts 折线/柱状/饼图</text>
+  <text x="175" y="430" text-anchor="middle" font-size="8" fill="#00B280">dataZoom · LTTB 采样</text>
+
+  <rect x="275" y="380" width="160" height="55" rx="4" fill="#f0fdf4" stroke="#00B280" stroke-width="1"/>
+  <text x="355" y="400" text-anchor="middle" font-size="10" font-weight="600" fill="#00B280">TableView</text>
+  <text x="355" y="416" text-anchor="middle" font-size="8" fill="#00B280">Naive UI NDataTable</text>
+  <text x="355" y="430" text-anchor="middle" font-size="8" fill="#00B280">虚拟滚动 · 分页 · 排序</text>
+
+  <rect x="450" y="380" width="160" height="55" rx="4" fill="#f0fdf4" stroke="#00B280" stroke-width="1"/>
+  <text x="530" y="400" text-anchor="middle" font-size="10" font-weight="600" fill="#00B280">DimensionToggles</text>
+  <text x="530" y="416" text-anchor="middle" font-size="8" fill="#00B280">维度显隐切换 Tag</text>
+  <text x="530" y="430" text-anchor="middle" font-size="8" fill="#00B280">图表联动显隐</text>
+
+  <rect x="625" y="380" width="185" height="55" rx="4" fill="#fff7ed" stroke="#FF9800" stroke-width="1"/>
+  <text x="717" y="400" text-anchor="middle" font-size="10" font-weight="600" fill="#FF9800">LoadingOverlay</text>
+  <text x="717" y="416" text-anchor="middle" font-size="8" fill="#FF9800">NSpin + 扫描计数</text>
+  <text x="717" y="430" text-anchor="middle" font-size="8" fill="#FF9800">已用时间 · 取消查询</text>
+
+  <!-- ═══════════════ STATE LAYER ═══════════════ -->
+  <rect x="30" y="510" width="1040" height="230" rx="10" fill="#fff" stroke="#e2e8f0" stroke-width="1" filter="url(#shadow)"/>
+  <rect x="30" y="510" width="1040" height="36" rx="10" fill="url(#purpleGrad)"/>
+  <rect x="30" y="536" width="1040" height="10" fill="url(#purpleGrad)"/>
+  <text x="550" y="532" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">State Layer — 状态管理层（Pinia Store）</text>
+
+  <!-- eventUnitsStore -->
+  <rect x="55" y="555" width="480" height="175" rx="6" fill="#faf8ff" stroke="#7C3AED" stroke-width="1"/>
+  <text x="75" y="578" font-size="13" font-weight="700" fill="#7C3AED">eventUnitsStore</text>
+  <text x="75" y="596" font-size="10" fill="#475669">▸ units: EventUnit[] — 事件单元列表（普通+自定义混合）</text>
+  <text x="75" y="614" font-size="10" fill="#475669">▸ globalFilters: FilterCondition[] — 全局属性筛选</text>
+  <text x="75" y="632" font-size="10" fill="#475669">▸ timeRange / compareMode / timeMode / granularity — 时间配置</text>
+  <text x="75" y="650" font-size="10" fill="#475669">▸ groupDimensions: Dimension[] — 分组维度</text>
+  <text x="75" y="672" font-size="10" fill="#7C3AED" font-weight="600">Actions:</text>
+  <text x="75" y="690" font-size="10" fill="#475669">addRegularUnit() · addCustomUnit() · removeUnit()</text>
+  <text x="75" y="706" font-size="10" fill="#475669">reorderUnits() · updateUnit() · resetAll()</text>
+  <text x="75" y="724" font-size="10" fill="#475669">getBadgeLetter(i) · getRefsForUnit(excludeId)</text>
+
+  <!-- analysisStore -->
+  <rect x="555" y="555" width="490" height="175" rx="6" fill="#f0fdf4" stroke="#00B280" stroke-width="1"/>
+  <text x="575" y="578" font-size="13" font-weight="700" fill="#00B280">analysisStore</text>
+  <text x="575" y="596" font-size="10" fill="#475669">▸ status: idle | loading | done | error — 分析状态机</text>
+  <text x="575" y="614" font-size="10" fill="#475669">▸ result: AnalysisResult | null — 分析结果</text>
+  <text x="575" y="632" font-size="10" fill="#475669">▸ scanCount / elapsed / queryTime / cacheHit — 查询元信息</text>
+  <text x="575" y="650" font-size="10" fill="#475669">▸ activeChart: line | bar | pie | table — 当前图表类型</text>
+  <text x="575" y="672" font-size="10" fill="#00B280" font-weight="600">Actions:</text>
+  <text x="575" y="690" font-size="10" fill="#475669">startAnalysis(payload) — 发起分析（含 AbortController）</text>
+  <text x="575" y="706" font-size="10" fill="#475669">cancel() — 取消分析 · resetResult() — 重置结果</text>
+  <text x="575" y="724" font-size="10" fill="#475669">dimVisibility: Record&lt;string, boolean&gt; — 维度显隐</text>
+
+  <!-- ═══════════════ API LAYER ═══════════════ -->
+  <rect x="30" y="755" width="1040" height="200" rx="10" fill="#fff" stroke="#e2e8f0" stroke-width="1" filter="url(#shadow)"/>
+  <rect x="30" y="755" width="1040" height="36" rx="10" fill="url(#greenGrad)"/>
+  <rect x="30" y="781" width="1040" height="10" fill="url(#greenGrad)"/>
+  <text x="550" y="777" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">API Layer — 接口层（Axios + RESTful）</text>
+
+  <!-- API 端点 -->
+  <rect x="55" y="800" width="240" height="48" rx="4" fill="#f0fdf4" stroke="#00B280" stroke-width="1"/>
+  <text x="175" y="818" text-anchor="middle" font-size="9" font-weight="700" fill="#00B280">POST /api/analysis/query</text>
+  <text x="175" y="838" text-anchor="middle" font-size="8" fill="#475669">执行分析查询 → AnalysisResponse</text>
+
+  <rect x="310" y="800" width="200" height="48" rx="4" fill="#f0fdf4" stroke="#00B280" stroke-width="1"/>
+  <text x="410" y="818" text-anchor="middle" font-size="9" font-weight="700" fill="#00B280">POST /api/analysis/cancel</text>
+  <text x="410" y="838" text-anchor="middle" font-size="8" fill="#475669">取消分析查询</text>
+
+  <rect x="525" y="800" width="240" height="48" rx="4" fill="#f0fdf4" stroke="#00B280" stroke-width="1"/>
+  <text x="645" y="818" text-anchor="middle" font-size="9" font-weight="700" fill="#00B280">GET/POST/DELETE /api/bookmarks</text>
+  <text x="645" y="838" text-anchor="middle" font-size="8" fill="#475669">书签 CRUD</text>
+
+  <rect x="780" y="800" width="265" height="48" rx="4" fill="#f0fdf4" stroke="#00B280" stroke-width="1"/>
+  <text x="912" y="818" text-anchor="middle" font-size="9" font-weight="700" fill="#00B280">GET /api/events|properties/...</text>
+  <text x="912" y="838" text-anchor="middle" font-size="8" fill="#475669">预设事件/属性/属性值查询</text>
+
+  <!-- Axios 特性 -->
+  <rect x="55" y="860" width="990" height="42" rx="4" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="550" y="878" text-anchor="middle" font-size="9" fill="#475669">Axios 特性：请求/响应拦截器 · AbortController 取消 · timeout+retry · 统一错误处理 · JWT Cookie 自动附带 · LRU 结果缓存 (Map)</text>
+  <text x="550" y="894" text-anchor="middle" font-size="9" fill="#475669">错误码映射：4xx → useMessage().error 提示原因 · 5xx → useMessage().error 稍后重试 · Network Error → NNotification 网络断开</text>
+
+  <!-- ═══════════════ EXTERNAL DEPS ═══════════════ -->
+  <rect x="30" y="970" width="1040" height="140" rx="10" fill="#fff" stroke="#e2e8f0" stroke-width="1" filter="url(#shadow)"/>
+  <rect x="30" y="970" width="1040" height="36" rx="10" fill="url(#orangeGrad)"/>
+  <rect x="30" y="996" width="1040" height="10" fill="url(#orangeGrad)"/>
+  <text x="550" y="992" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">External Dependencies — 外部依赖</text>
+
+  <rect x="55" y="1015" width="310" height="80" rx="4" fill="#fff7ed" stroke="#FF9800" stroke-width="1"/>
+  <text x="210" y="1038" text-anchor="middle" font-size="11" font-weight="700" fill="#FF9800">Naive UI (≥ 2.40)</text>
+  <text x="210" y="1058" text-anchor="middle" font-size="8" fill="#475669">NSelect · NButton · NCard · NTag · NDataTable</text>
+  <text x="210" y="1072" text-anchor="middle" font-size="8" fill="#475669">NInput · NDatePicker · NRadio · NSpace</text>
+  <text x="210" y="1086" text-anchor="middle" font-size="8" fill="#475669">NSpin · NModal · NPopconfirm · useMessage</text>
+
+  <rect x="380" y="1015" width="310" height="80" rx="4" fill="#fff7ed" stroke="#FF9800" stroke-width="1"/>
+  <text x="535" y="1038" text-anchor="middle" font-size="11" font-weight="700" fill="#FF9800">ECharts (≥ 5.5)</text>
+  <text x="535" y="1058" text-anchor="middle" font-size="8" fill="#475669">LineChart · BarChart · PieChart</text>
+  <text x="535" y="1072" text-anchor="middle" font-size="8" fill="#475669">DataZoomComponent · TooltipComponent · LegendComponent</text>
+  <text x="535" y="1086" text-anchor="middle" font-size="8" fill="#475669">LTTB 降采样 · CanvasRenderer · 按需引入</text>
+
+  <rect x="705" y="1015" width="340" height="80" rx="4" fill="#fff7ed" stroke="#FF9800" stroke-width="1"/>
+  <text x="875" y="1038" text-anchor="middle" font-size="11" font-weight="700" fill="#FF9800">其他依赖</text>
+  <text x="875" y="1058" text-anchor="middle" font-size="8" fill="#475669">Pinia (≥ 2.1) — 状态管理 · DevTools 支持</text>
+  <text x="875" y="1072" text-anchor="middle" font-size="8" fill="#475669">Axios (≥ 1.7) — HTTP 客户端 · 拦截器</text>
+  <text x="875" y="1086" text-anchor="middle" font-size="8" fill="#475669">lodash-es — debounce/throttle/cloneDeep</text>
+
+  <!-- ═══════════════ DATA FLOW ARROWS ═══════════════ -->
+  <!-- View → Store -->
+  <line x1="550" y1="495" x2="550" y2="510" stroke="#1a73e8" stroke-width="2" marker-end="url(#arrowBlue)"/>
+  <text x="560" y="506" font-size="9" fill="#1a73e8">dispatch actions</text>
+
+  <!-- Store → API -->
+  <line x1="550" y1="740" x2="550" y2="755" stroke="#7C3AED" stroke-width="2" marker-end="url(#arrowBlue)"/>
+  <text x="560" y="751" font-size="9" fill="#7C3AED">axios request</text>
+
+  <!-- API → External -->
+  <line x1="550" y1="955" x2="550" y2="970" stroke="#00B280" stroke-width="2" marker-end="url(#arrowBlue)"/>
+  <text x="560" y="966" font-size="9" fill="#00B280">import &amp; use</text>
+
+  <!-- ═══════════════ COMPOSABLES ═══════════════ -->
+  <rect x="30" y="1125" width="1040" height="110" rx="10" fill="#fff" stroke="#e2e8f0" stroke-width="1" filter="url(#shadow)"/>
+  <rect x="30" y="1125" width="1040" height="36" rx="10" fill="#64748B"/>
+  <rect x="30" y="1151" width="1040" height="10" fill="#64748B"/>
+  <text x="550" y="1147" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Composables — 可复用逻辑（Composition API）</text>
+
+  <rect x="55" y="1170" width="230" height="52" rx="4" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="170" y="1190" text-anchor="middle" font-size="10" font-weight="600" fill="#475669">useDragDrop</text>
+  <text x="170" y="1208" text-anchor="middle" font-size="8" fill="#94a3b8">HTML5 DnD · 中线计算 · 事件委托</text>
+
+  <rect x="300" y="1170" width="230" height="52" rx="4" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="415" y="1190" text-anchor="middle" font-size="10" font-weight="600" fill="#475669">useExpression</text>
+  <text x="415" y="1208" text-anchor="middle" font-size="8" fill="#94a3b8">Token CRUD · 公式预览 · 语法校验</text>
+
+  <rect x="545" y="1170" width="230" height="52" rx="4" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="660" y="1190" text-anchor="middle" font-size="10" font-weight="600" fill="#475669">useChart</text>
+  <text x="660" y="1208" text-anchor="middle" font-size="8" fill="#94a3b8">ECharts init · setOption · resize</text>
+
+  <rect x="790" y="1170" width="255" height="52" rx="4" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="917" y="1190" text-anchor="middle" font-size="10" font-weight="600" fill="#475669">useAnalysis</text>
+  <text x="917" y="1208" text-anchor="middle" font-size="8" fill="#94a3b8">查询Payload构建 · 校验 · 取消 · 防抖</text>
+
+</svg>

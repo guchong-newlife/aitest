@@ -1,0 +1,37 @@
+:root {
+  --primary: #1a73e8;
+  --primary-light: #e8f0fe;
+  --primary-dark: #1557b0;
+  --accent: #00B280;
+  --bg: #f0f2f5;
+  --card: #fff;
+  --text: #171C26;
+  --text-secondary: #475669;
+  --text-muted: #94a3b8;
+  --border: #e2e8f0;
+  --radius: 6px;
+  --shadow: 0 1px 3px rgba(0,0,0,.06);
+  --orange: #FF9800;
+  --custom-accent: #7C3AED;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  font-size: 13px;
+  min-width: 1200px;
+}
+
+/* NaiveUI 下拉菜单 — 长文本自适应，最长 600px */
+.n-base-select-menu {
+  width: auto !important;
+  min-width: fit-content;
+  max-width: 600px;
+}
